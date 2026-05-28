@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Волейбол - информационный сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+	
+	background: #d4e6f1;
+            color: blue
+             font-family: 'Montserrat', 'Segoe UI', 'Times New Roman' sans-serif;
+	font-size: 30px
+	
+        }
+
+        /* Шапка */
+         .header {
+            background: #0f2b3d;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        
+        }
+
+	/* меню */
+        .menu a {
+            color: white;
+            padding: 8px 20px;
+            border: 2px solid rgba(255,255,255,0.5);
+            border-radius: 5px;
+            cursor: pointer;
+       
+        }
+	/* наводка на кнопки */
+	.menu a:hover {
+   	 background: #f9a826;
+   	 border-color: #f9a826;
+   	 color: #1e2a3e;
+	}
+
+        /* Контент */
+        .content {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #1a4a6f;
+            margin: 25px;
+        }
+
+        h3 {
+            margin: 25px ;
+            color: #0f2b3d;
+      
+        
+        }
+
+        .card, .player, .fact-card {
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    
+        }
+
+        .player img {
+            width: 130px;
+            height: 130px;
+            border-radius: 60%;
+        
+        }
+
+       
+
+        .fact-number {
+            background: #f9a826;
+            color: #1e2a3e;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            align-items: center;
+            font-size: 28px;
+            margin:15px;
+       
+        }
+
+        .footer {
+            background: #0f2b3d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
